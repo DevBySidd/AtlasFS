@@ -1,0 +1,15 @@
+﻿node_modules/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+dist/
+build/
+.vite/
+
+backend/storage/
+downloaded.txt
+fault_test.txt
+test.txt

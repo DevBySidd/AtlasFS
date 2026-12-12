@@ -1,0 +1,16 @@
+{
+  "name": "atlasfs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AtlasFS Distributed File Storage System",
+  "scripts": {
+    "dev": "concurrently -k \"npm:backend\" \"npm:frontend\"",
+    "backend": "cd backend && ..\\.venv\\Scripts\\python.exe -m uvicorn app.main:app --reload --host 127.0.0.1 --port 8000",
+    "frontend": "npm --prefix frontend run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  },
+  "license": "ISC",
+  "type": "commonjs"
+}
